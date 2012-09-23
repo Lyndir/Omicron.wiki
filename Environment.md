@@ -27,7 +27,9 @@ Randomly, astroids crash into the ground, destroying any non-liquid or solid in 
 
 Certain tiles provide resources when mined.  See the section on Resources for more.
 
-Certain moons contain ruins which are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.
+Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.  Ruins can be any of the following:
+* Mining Facility
+* Global Insurgency Device
 
 ### Sky level environment
 
@@ -99,3 +101,40 @@ The following victory conditions exist, each of which may be individually enable
 * Supremacy: All other factions have surrendered or been destroyed.
 * Migration: A faction has successfully completed mass exodus to Omnicron.
 * Might: A faction has become a super-power by obtaining a score that is 10k greater than that of their second.
+* Capture: 30 turns after a faction has obtained and activated a global insurgency device, it will trigger a revolt with all factions, converting them into the activating faction.
+
+### Migration
+
+The planet of Omnicron is wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
+
+When the first faction learns about the existance of Omnicron, its location becomes known immediately to all other factions.  This generally triggers a space race or otherwise accelerates the gameplay toward one of the victory conditions.
+
+To colonize Omnicron and trigger this victory condition, a faction needs to:
+* Build a colonization spacecraft.
+* Prepare for mass exodus by populating the craft with 1 million passengers.
+* Launch the colonization craft into space.
+* Defend the craft on its way out from attacks by rivaling factions.
+
+A faction's attempt at migration can be sabotaged by other factions.  They can:
+* Destroy the construction site of the craft.
+* Destroy the craft as it is being populated.
+* Destroy the craft on its way into space.
+
+While ascending, a colonization craft travels from the ground level through the sky level into the space level.  At any of these levels, the craft may be assaulted by rivaling factions in an attempt to sabotage the migrating faction's victory.
+
+### Might
+
+
+
+### Capture
+
+While exploring the surface of the moon, factions will encounter ruins of different sorts.  Some ruins will contain Global Insurgency Devices.  These devices, when captured, become active and initiate a world-wide insurgency attempt.  The preparation for this insurgency takes 30 days.
+
+As soon as the insurgency preparation begins, all factions immediately learn that a global insurgency is being prepared in favor of a certain race.  They do not learn the race that is preparing the insurgency, however they do learn the location of the insurgency device.  This generally triggers a race to obliterate the insurgency device or otherwise accelerates the gameplay toward one of the victory conditions.
+
+To assure victory through capture, a faction must:
+* Find a Global Insurgency Device
+* Repair it to capture the device, which triggers its activation
+* Defend the device for 30 days from assaults by rivaling factions
+
+The only way to prevent a faction's victory through insurgency once it has activated a device is by destroying the active device.  An active device cannot be captured by another faction.  The insurgency cannot be halted in any way other than by the destruction of the device that triggered it.  Multiple insurgencies may be in progress at any one time, only the insurgency that first completes its cycle (and the first that was activated, if multiple devices complete a cycle on the same turn) assures a victory.
