@@ -27,9 +27,7 @@ Randomly, astroids crash into the ground, destroying any non-liquid or solid in 
 
 Certain tiles provide resources when mined.  See the section on Resources for more.
 
-Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.  Ruins can be any of the following:
-* Mining Facility
-* Global Insurgency Device
+Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.
 
 ### Sky level environment
 
@@ -56,8 +54,8 @@ The game provides the following minable resources:
 * Rare Elements (Re)
 
 Resources are available from tiles in the following levels:
-* Ground Level, Mining Facility: Fu, Si, Mt
-* Space Level, Mining Station: Fu, Si, Mt, Re
+* Ground Level: Fu, Si, Mt
+* Space Level: Fu, Si, Mt, Re
 
 ### Fu: Fuel
 
@@ -103,9 +101,13 @@ The following victory conditions exist, each of which may be individually enable
 * Might: A faction has become a super-power by obtaining a score that is 10k greater than that of their second.
 * Capture: 30 turns after a faction has obtained and activated a global insurgency device, it will trigger a revolt with all factions, converting them into the activating faction.
 
+### Supremacy
+
+
+
 ### Migration
 
-The planet of Omnicron is wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
+The planet of Omnicron is distant yet wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
 
 When the first faction learns about the existance of Omnicron, its location becomes known immediately to all other factions.  This generally triggers a space race or otherwise accelerates the gameplay toward one of the victory conditions.
 
@@ -124,7 +126,15 @@ While ascending, a colonization craft travels from the ground level through the 
 
 ### Might
 
+As factions expand, a score metric keeps track of how well they're progressing.  Factions with a larger score are generally farther advanced and more of a danger to factions that lag behind in score.
 
+When a faction develops a very large score-gap from the other factions, it may develop into a super-power.  Becoming a super-power immediately triggers a victory, since super-powers have become powerful enough to be no more match for the other factions.
+
+To assure victory through might, a faction must reach a score that is at least 10k larger than that of any other faction and maintain it for at least 10 turns.
+
+To prevent a faction's victory through might, other factions need to either boost their own scores and/or decrease the mighty faction's score as fast as possible in an attempt to close the gap between their scores to lower than 10k.
+
+Score is allocated for certain buildings and vehicles.  The destruction or deactivation of these units causes their score bonus to disappear from the faction's total score.
 
 ### Capture
 
@@ -138,3 +148,21 @@ To assure victory through capture, a faction must:
 * Defend the device for 30 days from assaults by rivaling factions
 
 The only way to prevent a faction's victory through insurgency once it has activated a device is by destroying the active device.  An active device cannot be captured by another faction.  The insurgency cannot be halted in any way other than by the destruction of the device that triggered it.  Multiple insurgencies may be in progress at any one time, only the insurgency that first completes its cycle (and the first that was activated, if multiple devices complete a cycle on the same turn) assures a victory.
+
+## Units
+
+Game units can be buildings, vehicles or satelites and are defined by a set of modules that implement behavioral traits.  Each module specifies a capabiliy and units implement modules by a unique set of module properties.
+
+The game features the following modules:
+* Base: Implemented by all units and defines a set of base properties.
+* Constructor: Unit can construct other units.
+* Container: Unit can hold resources.
+* Loader: Unit can hold other units.
+* Weapon: Unit can cause damage to other units.
+* Extractor: Unit can extract resources.
+
+### Base Module
+
+The base module provides a basic set of properties that all units implement.
+
+* 
