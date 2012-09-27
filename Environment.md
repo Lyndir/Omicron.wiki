@@ -160,9 +160,58 @@ The game features the following modules:
 * Loader: Unit can hold other units.
 * Weapon: Unit can cause damage to other units.
 * Extractor: Unit can extract resources.
+* Building: Unit is a fixed structure.
 
 ### Base Module
 
 The base module provides a basic set of properties that all units implement.
 
-* 
+* Health: Determines how much more damage a unit is able to take before it is destroyed.
+* Armor: Determines how well a unit is protected from attacks.
+* View Range: Determines how far the unit can get a visual on his surroundings, provided his view is unobstructed.
+* Supported Layers: A set of layers the unit supports.  The unit can only exist in one of these game layers.
+
+### Constructor Module
+
+The constructor module gives a unit the capability to construct other units.
+
+* Supported Module: A module that this constructor can build.
+* Build Speed: A factor that determines how fast this constructor can build units.
+
+### Container Module
+
+The container module gives a unit the ability to hold and store resources.
+
+* Supported Resource: The type of resource that this container can hold.
+* Capacity: The maximum amount of the resource that this container can hold.
+
+### Loader Module
+
+The loader module allows units to dock or hold other units.
+
+* Supported Module: Allows loading of units that support this module.
+* Capacity: The maximum amount of supported units that this loader can hold.
+
+### Weapon Module
+
+The weapon module gives the unit the ability to perform offensive action.
+
+* Fire Power: The average attack strength this weapon.
+* Varience: The amount of random deviation applied to the weapon's fire power when fired.
+* Type: The type of attack this weapon performs.
+* Supported Layers: A set of layers on which the weapon is able to strike units.
+* Range: Determines how far a target unit can be for the weapon to be able to strike it.
+
+### Extractor Module
+
+The extractor module allows a unit to extract resources present in tiles.
+
+* Supported Resource: The type of resource that this extractor is able to extract.
+* Speed: The amount of resources this extractor is able to extract at once.
+
+### Building Module
+
+The building module defines units that are fixed structures.
+
+* Sub-Building Type: The type of sub-building this building requires.
+* Sub-Building Count: The amount of sub-buildings this building supports.
