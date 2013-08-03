@@ -1,8 +1,6 @@
-# Environment
-
 The Omnicron gameplay occurs on a world's moons where several factions are battling it out for control of the newly discovered resources.
 
-## Game world
+# Game world (completion: done)
 
 A single game takes place on one of the moons.  The playable area is defined as "the game world".
 
@@ -13,27 +11,27 @@ The game world consists of:
 
 The game world is defined by a 2-dimensional fixed-size grid of hexagonal tiles at each of these levels, which wrap at the world's boundaries.
 
-## Game environment
+# Game environment
 
 The game world's tiles initial content depends on the level.
 
-### Ground level environment
+## Ground level environment (completion: partial)
 
 The tiles are mostly either liquid or solid.  These can be traversed only by units fit for transportation over either or both of these types of terrain.
 
 Debris and vegitation (on certain moons) is distrubted across the game world.
 
-Randomly, astroids crash into the ground, destroying any non-liquid or solid in a 2 tile radius.  Astroid crashes leave resources in random tiles that were affected by the blast.  These resources can be of any type supported by the space level.
-
 Certain tiles provide resources when mined.  See the section on Resources for more.
+
+Randomly, astroids crash into the ground, destroying any non-liquid or solid in a 2 tile radius.  Astroid crashes leave resources in random tiles that were affected by the blast.  These resources can be of any type supported by the space level.
 
 Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.
 
-### Sky level environment
+## Sky level environment (completion: done)
 
 The sky tiles are initially all empty.
 
-### Space level environment
+## Space level environment (completion: partial)
 
 The space tiles are initially mostly empty except for a few pockets of space debris.
 
@@ -41,7 +39,7 @@ Randomly, new astroids enter the space level as debris.
 
 Space debris can be mined.  See the section on Resources for more.
 
-## Resources
+# Resources (completion: partial)
 
 Certain tiles in the game provide the ability to mine resources.  Tiles that provide resources are allocated in the beginning of the game.  Certain events throughout the game can introduce new resources, such as astroids collisions.
 
@@ -49,7 +47,7 @@ Mining buildings have a reach of three tiles, including their own.  All minable 
 
 The game provides the following minable resources:
 * Fuel (Fu)
-* Silicone (Si)
+* Silicon (Si)
 * Metals (Mt)
 * Rare Elements (Re)
 
@@ -57,7 +55,7 @@ Resources are available from tiles in the following levels:
 * Ground Level: Fu, Si, Mt
 * Space Level: Fu, Si, Mt, Re
 
-### Fu: Fuel
+## Fu: Fuel (completion: partial)
 
 The fuel resource (Fu) is an abstraction of resources that can provide energy to machines.  Throughout the game, Fu is used for the following purposes:
 
@@ -66,7 +64,7 @@ The fuel resource (Fu) is an abstraction of resources that can provide energy to
 
 This makes Fu the most important resource for keeping a live and healthy economy.
 
-### Si: Silicone
+## Si: Silicone (completion: partial)
 
 High-tech machinery in the game operates on silicone-based circuitry.  The silicone resource (Si) is required for the construction of circuitry.  Throughout the game, Si is used for the following purposes:
 
@@ -74,7 +72,7 @@ High-tech machinery in the game operates on silicone-based circuitry.  The silic
 
 Si's importance is therefore mainly in the fact that it provides the faction with much more evolved technology.  An abundance of Si allows for more powerful or efficiently operating equipment.
 
-### Mt: Metals
+## Mt: Metals (completion: partial)
 
 The metals (Mt) resource is an abstraction of resources that provide construction and framing capabilities.  Throughout the game, Mt is used for the following purposes:
 
@@ -83,7 +81,7 @@ The metals (Mt) resource is an abstraction of resources that provide constructio
 
 As a result, Mt is the most important resource for an expanding faction.  A shortage of Mt will halt all construction and starve a faction of its ability to expand.
 
-### Re: Rare Elements
+## Re: Rare Elements (completion: partial)
 
 The rare elements (Re) resource is an abstraction of rare resources that do not naturally occur on the surface.  They are foreign elements introduced through space objects entering orbit or colliding with the ground level.  Throughout the game, Re is used for the following purposes:
 
@@ -91,7 +89,7 @@ The rare elements (Re) resource is an abstraction of rare resources that do not 
 
 Re allows a faction to get a unique edge or surprize other factions with a rare display of power.  Re is of special strategic importance, both to control and to prevent others from controlling.
 
-## Victory Conditions
+# Victory Conditions (completion: none)
 
 A game of Omnicron involves multiple factions (2+) battling it out until the first faction reaches one of the victory conditions.  Victory conditions cause the conflict to end by a re-balancing.
 
@@ -101,11 +99,11 @@ The following victory conditions exist, each of which may be individually enable
 * Might: A faction has become a super-power by obtaining a score that is 10k greater than that of their second.
 * Capture: 30 turns after a faction has obtained and activated a global insurgency device, it will trigger a revolt with all factions, converting them into the activating faction.
 
-### Supremacy
+## Supremacy (completion: none)
 
 
 
-### Migration
+## Migration (completion: none)
 
 The planet of Omnicron is distant yet wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
 
@@ -124,7 +122,7 @@ A faction's attempt at migration can be sabotaged by other factions.  They can:
 
 While ascending, a colonization craft travels from the ground level through the sky level into the space level.  At any of these levels, the craft may be assaulted by rivaling factions in an attempt to sabotage the migrating faction's victory.
 
-### Might
+## Might (completion: none)
 
 As factions expand, a score metric keeps track of how well they're progressing.  Factions with a larger score are generally farther advanced and more of a danger to factions that lag behind in score.
 
@@ -136,7 +134,7 @@ To prevent a faction's victory through might, other factions need to either boos
 
 Score is allocated for certain buildings and vehicles.  The destruction or deactivation of these units causes their score bonus to disappear from the faction's total score.
 
-### Capture
+## Capture (completion: none)
 
 While exploring the surface of the moon, factions will encounter ruins of different sorts.  Some ruins will contain Global Insurgency Devices.  These devices, when captured, become active and initiate a world-wide insurgency attempt.  The preparation for this insurgency takes 30 days.
 
@@ -149,12 +147,13 @@ To assure victory through capture, a faction must:
 
 The only way to prevent a faction's victory through insurgency once it has activated a device is by destroying the active device.  An active device cannot be captured by another faction.  The insurgency cannot be halted in any way other than by the destruction of the device that triggered it.  Multiple insurgencies may be in progress at any one time, only the insurgency that first completes its cycle (and the first that was activated, if multiple devices complete a cycle on the same turn) assures a victory.
 
-## Units
+# Units (completion: partial)
 
 Game units can be buildings, vehicles or satelites and are defined by a set of modules that implement behavioral traits.  Each module specifies a capabiliy and units implement modules by a unique set of module properties.
 
 The game features the following modules:
 * Base: Implemented by all units and defines a set of base properties.
+* Mobility: Unit is automotive.
 * Constructor: Unit can construct other units.
 * Container: Unit can hold resources.
 * Loader: Unit can hold other units.
@@ -162,56 +161,79 @@ The game features the following modules:
 * Extractor: Unit can extract resources.
 * Building: Unit is a fixed structure.
 
-### Base Module
+## Base Module (completion: done)
 
 The base module provides a basic set of properties that all units implement.
 
-* Health: Determines how much more damage a unit is able to take before it is destroyed.
-* Armor: Determines how well a unit is protected from attacks.
+* Maximum Health: Determines how much damage a completely healthy unit can take before it is destroyed.
+* Armor: Determines how well a unit is protected from incoming damage.
+* Damage: Determines how much damage the unit has so far incurred.
 * View Range: Determines how far the unit can get a visual on his surroundings, provided his view is unobstructed.
 * Supported Layers: A set of layers the unit supports.  The unit can only exist in one of these game layers.
 
-### Constructor Module
+## Mobility Module (completion: done)
+
+The mobility module gives a unit the capability to move around in the level on its own.
+
+* Movement Speed: A factor that determines how far this unit can move per turn.
+* Level Multiplier: Per level type, a multiplier that defines how well it is able to move within a level of that type.
+
+## Constructor Module (completion: none)
 
 The constructor module gives a unit the capability to construct other units.
 
 * Supported Module: A module that this constructor can build.
 * Build Speed: A factor that determines how fast this constructor can build units.
 
-### Container Module
+## Container Module (completion: done)
 
 The container module gives a unit the ability to hold and store resources.
 
-* Supported Resource: The type of resource that this container can hold.
+* Resource Type: The type of resource that this container can hold.
 * Capacity: The maximum amount of the resource that this container can hold.
 
-### Loader Module
+## Extractor Module (completion: done)
+
+The extractor module allows a unit to extract resources present in tiles.
+
+* Resource Type: The type of resource that this extractor is able to extract.
+* Speed: The amount of resources this extractor is able to extract at once.
+
+## Loader Module (completion: none)
 
 The loader module allows units to dock or hold other units.
 
 * Supported Module: Allows loading of units that support this module.
 * Capacity: The maximum amount of supported units that this loader can hold.
 
-### Weapon Module
+## Weapon Module (completion: done)
 
 The weapon module gives the unit the ability to perform offensive action.
 
 * Fire Power: The average attack strength this weapon.
-* Varience: The amount of random deviation applied to the weapon's fire power when fired.
+* Variance: The amount of random deviation applied to the weapon's fire power when fired.
 * Type: The type of attack this weapon performs.
 * Supported Layers: A set of layers on which the weapon is able to strike units.
 * Range: Determines how far a target unit can be for the weapon to be able to strike it.
+* Repeat: The amount of times a weapon can fire per turn.
+* Ammunition Load: The amount of ammunition this weapon has when it is fully loaded.
 
-### Extractor Module
-
-The extractor module allows a unit to extract resources present in tiles.
-
-* Supported Resource: The type of resource that this extractor is able to extract.
-* Speed: The amount of resources this extractor is able to extract at once.
-
-### Building Module
+## Building Module (completion: none)
 
 The building module defines units that are fixed structures.
 
 * Sub-Building Type: The type of sub-building this building requires.
 * Sub-Building Count: The amount of sub-buildings this building supports.
+
+# Formulas
+
+These equations determine how properties relate to each other.
+
+## Movement
+
+* [movement speed] * [level multiplier] = [max movement tiles per turn]
+
+## Weapon
+
+* [damage] += [fire power] + [variance] * {rnd} - [armor]
+* [remaining health] = [max health] - [damage]
