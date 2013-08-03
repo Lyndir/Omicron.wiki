@@ -8,6 +8,8 @@ To contribute in any other way (create a game client, game AI, provide artwork, 
 
 Currently, the game has only one client: [omicron-cli](https://github.com/Lyndir/Omicron/tree/master/omicron-cli).  This is a Java client that runs in a terminal.
 
+![omicron-cli screenshot](http://stuff.lhunath.com/shots/shot.1375498126.png)
+
 We are expecting future clients for: web, desktop, iOS, Android.
 
 # AI
