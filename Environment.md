@@ -1,6 +1,10 @@
 The Omnicron gameplay occurs on a world's moons where several factions are battling it out for control of the newly discovered resources.
 
-# Game world (completion: done)
+# Editing note
+
+When you edit a section that has a _completion_ tag, **make sure to update** the tag to reflect the degree in which the section's text has been implemented in the code.
+
+# Game world _(completion: done)_
 
 A single game takes place on one of the moons.  The playable area is defined as "the game world".
 
@@ -15,7 +19,7 @@ The game world is defined by a 2-dimensional fixed-size grid of hexagonal tiles 
 
 The game world's tiles initial content depends on the level.
 
-## Ground level environment (completion: partial)
+## Ground level environment _(completion: partial)_
 
 The tiles are mostly either liquid or solid.  These can be traversed only by units fit for transportation over either or both of these types of terrain.
 
@@ -27,11 +31,11 @@ Randomly, astroids crash into the ground, destroying any non-liquid or solid in 
 
 Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.
 
-## Sky level environment (completion: done)
+## Sky level environment _(completion: done)_
 
 The sky tiles are initially all empty.
 
-## Space level environment (completion: partial)
+## Space level environment _(completion: partial)_
 
 The space tiles are initially mostly empty except for a few pockets of space debris.
 
@@ -39,7 +43,7 @@ Randomly, new astroids enter the space level as debris.
 
 Space debris can be mined.  See the section on Resources for more.
 
-# Resources (completion: partial)
+# Resources _(completion: partial)_
 
 Certain tiles in the game provide the ability to mine resources.  Tiles that provide resources are allocated in the beginning of the game.  Certain events throughout the game can introduce new resources, such as astroids collisions.
 
@@ -55,7 +59,7 @@ Resources are available from tiles in the following levels:
 * Ground Level: Fu, Si, Mt
 * Space Level: Fu, Si, Mt, Re
 
-## Fu: Fuel (completion: partial)
+## Fu: Fuel _(completion: partial)_
 
 The fuel resource (Fu) is an abstraction of resources that can provide energy to machines.  Throughout the game, Fu is used for the following purposes:
 
@@ -64,7 +68,7 @@ The fuel resource (Fu) is an abstraction of resources that can provide energy to
 
 This makes Fu the most important resource for keeping a live and healthy economy.
 
-## Si: Silicone (completion: partial)
+## Si: Silicone _(completion: partial)_
 
 High-tech machinery in the game operates on silicone-based circuitry.  The silicone resource (Si) is required for the construction of circuitry.  Throughout the game, Si is used for the following purposes:
 
@@ -72,7 +76,7 @@ High-tech machinery in the game operates on silicone-based circuitry.  The silic
 
 Si's importance is therefore mainly in the fact that it provides the faction with much more evolved technology.  An abundance of Si allows for more powerful or efficiently operating equipment.
 
-## Mt: Metals (completion: partial)
+## Mt: Metals _(completion: partial)_
 
 The metals (Mt) resource is an abstraction of resources that provide construction and framing capabilities.  Throughout the game, Mt is used for the following purposes:
 
@@ -81,7 +85,7 @@ The metals (Mt) resource is an abstraction of resources that provide constructio
 
 As a result, Mt is the most important resource for an expanding faction.  A shortage of Mt will halt all construction and starve a faction of its ability to expand.
 
-## Re: Rare Elements (completion: partial)
+## Re: Rare Elements _(completion: partial)_
 
 The rare elements (Re) resource is an abstraction of rare resources that do not naturally occur on the surface.  They are foreign elements introduced through space objects entering orbit or colliding with the ground level.  Throughout the game, Re is used for the following purposes:
 
@@ -89,7 +93,7 @@ The rare elements (Re) resource is an abstraction of rare resources that do not 
 
 Re allows a faction to get a unique edge or surprize other factions with a rare display of power.  Re is of special strategic importance, both to control and to prevent others from controlling.
 
-# Victory Conditions (completion: none)
+# Victory Conditions _(completion: none)_
 
 A game of Omnicron involves multiple factions (2+) battling it out until the first faction reaches one of the victory conditions.  Victory conditions cause the conflict to end by a re-balancing.
 
@@ -99,11 +103,11 @@ The following victory conditions exist, each of which may be individually enable
 * Might: A faction has become a super-power by obtaining a score that is 10k greater than that of their second.
 * Capture: 30 turns after a faction has obtained and activated a global insurgency device, it will trigger a revolt with all factions, converting them into the activating faction.
 
-## Supremacy (completion: none)
+## Supremacy _(completion: none)_
 
 
 
-## Migration (completion: none)
+## Migration _(completion: none)_
 
 The planet of Omnicron is distant yet wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
 
@@ -122,7 +126,7 @@ A faction's attempt at migration can be sabotaged by other factions.  They can:
 
 While ascending, a colonization craft travels from the ground level through the sky level into the space level.  At any of these levels, the craft may be assaulted by rivaling factions in an attempt to sabotage the migrating faction's victory.
 
-## Might (completion: none)
+## Might _(completion: none)_
 
 As factions expand, a score metric keeps track of how well they're progressing.  Factions with a larger score are generally farther advanced and more of a danger to factions that lag behind in score.
 
@@ -134,7 +138,7 @@ To prevent a faction's victory through might, other factions need to either boos
 
 Score is allocated for certain buildings and vehicles.  The destruction or deactivation of these units causes their score bonus to disappear from the faction's total score.
 
-## Capture (completion: none)
+## Capture _(completion: none)_
 
 While exploring the surface of the moon, factions will encounter ruins of different sorts.  Some ruins will contain Global Insurgency Devices.  These devices, when captured, become active and initiate a world-wide insurgency attempt.  The preparation for this insurgency takes 30 days.
 
@@ -147,7 +151,7 @@ To assure victory through capture, a faction must:
 
 The only way to prevent a faction's victory through insurgency once it has activated a device is by destroying the active device.  An active device cannot be captured by another faction.  The insurgency cannot be halted in any way other than by the destruction of the device that triggered it.  Multiple insurgencies may be in progress at any one time, only the insurgency that first completes its cycle (and the first that was activated, if multiple devices complete a cycle on the same turn) assures a victory.
 
-# Units (completion: partial)
+# Units _(completion: partial)_
 
 Game units can be buildings, vehicles or satelites and are defined by a set of modules that implement behavioral traits.  Each module specifies a capabiliy and units implement modules by a unique set of module properties.
 
@@ -161,7 +165,7 @@ The game features the following modules:
 * Extractor: Unit can extract resources.
 * Building: Unit is a fixed structure.
 
-## Base Module (completion: done)
+## Base Module _(completion: done)_
 
 The base module provides a basic set of properties that all units implement.
 
@@ -171,42 +175,42 @@ The base module provides a basic set of properties that all units implement.
 * View Range: Determines how far the unit can get a visual on his surroundings, provided his view is unobstructed.
 * Supported Layers: A set of layers the unit supports.  The unit can only exist in one of these game layers.
 
-## Mobility Module (completion: done)
+## Mobility Module _(completion: done)_
 
 The mobility module gives a unit the capability to move around in the level on its own.
 
 * Movement Speed: A factor that determines how far this unit can move per turn.
 * Level Multiplier: Per level type, a multiplier that defines how well it is able to move within a level of that type.
 
-## Constructor Module (completion: none)
+## Constructor Module _(completion: none)_
 
 The constructor module gives a unit the capability to construct other units.
 
 * Supported Module: A module that this constructor can build.
 * Build Speed: A factor that determines how fast this constructor can build units.
 
-## Container Module (completion: done)
+## Container Module _(completion: done)_
 
 The container module gives a unit the ability to hold and store resources.
 
 * Resource Type: The type of resource that this container can hold.
 * Capacity: The maximum amount of the resource that this container can hold.
 
-## Extractor Module (completion: done)
+## Extractor Module _(completion: done)_
 
 The extractor module allows a unit to extract resources present in tiles.
 
 * Resource Type: The type of resource that this extractor is able to extract.
 * Speed: The amount of resources this extractor is able to extract at once.
 
-## Loader Module (completion: none)
+## Loader Module _(completion: none)_
 
 The loader module allows units to dock or hold other units.
 
 * Supported Module: Allows loading of units that support this module.
 * Capacity: The maximum amount of supported units that this loader can hold.
 
-## Weapon Module (completion: done)
+## Weapon Module _(completion: done)_
 
 The weapon module gives the unit the ability to perform offensive action.
 
@@ -218,7 +222,7 @@ The weapon module gives the unit the ability to perform offensive action.
 * Repeat: The amount of times a weapon can fire per turn.
 * Ammunition Load: The amount of ammunition this weapon has when it is fully loaded.
 
-## Building Module (completion: none)
+## Building Module _(completion: none)_
 
 The building module defines units that are fixed structures.
 
