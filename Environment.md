@@ -165,7 +165,7 @@ The game features the following modules:
 * Extractor: Unit can extract resources.
 * Building: Unit is a fixed structure.
 
-## Base Module _(completion: done)_
+## Base Module `1Mt` _(completion: done)_
 
 The base module provides a basic set of properties that all units implement.
 
@@ -175,14 +175,14 @@ The base module provides a basic set of properties that all units implement.
 * View Range: Determines how far the unit can get a visual on his surroundings, provided his view is unobstructed.
 * Supported Layers: A set of layers the unit supports.  The unit can only exist in one of these game layers.
 
-## Mobility Module _(completion: done)_
+## Mobility Module `1Mt` _(completion: done)_
 
 The mobility module gives a unit the capability to move around in the level on its own.
 
 * Movement Speed: A factor that determines how far this unit can move per turn.
 * Level Multiplier: Per level type, a multiplier that defines how well it is able to move within a level of that type.
 
-## Constructor Module _(completion: done)_
+## Constructor Module `2Mt` _(completion: partial)_
 
 The constructor module gives a unit the capability to construct other units.
 
@@ -195,28 +195,30 @@ When a constructor module targets a site, its remaining speed will automatically
 
 Work will only happen when the module has a target and that target is adjacent to this module's unit.
 
-## Container Module _(completion: done)_
+To complete a unit of work, a constructor needs resources.  The amount of resources required per unit of work on a module are defined by the module being built.  The constructor needs a link to a container that can provide the required resources from stock and will deplete its stock as it completes work.
+
+## Container Module `1Mt` _(completion: done)_
 
 The container module gives a unit the ability to hold and store resources.
 
 * Resource Type: The type of resource that this container can hold.
 * Capacity: The maximum amount of the resource that this container can hold.
 
-## Extractor Module _(completion: done)_
+## Extractor Module `1Mt` _(completion: done)_
 
 The extractor module allows a unit to extract resources present in tiles.
 
 * Resource Type: The type of resource that this extractor is able to extract.
 * Speed: The amount of resources this extractor is able to extract at once.
 
-## Loader Module _(completion: none)_
+## Loader Module `1Mt` _(completion: none)_
 
 The loader module allows units to dock or hold other units.
 
 * Supported Module: Allows loading of units that support this module.
 * Capacity: The maximum amount of supported units that this loader can hold.
 
-## Weapon Module _(completion: done)_
+## Weapon Module `2Mt` _(completion: done)_
 
 The weapon module gives the unit the ability to perform offensive action.
 
@@ -228,7 +230,7 @@ The weapon module gives the unit the ability to perform offensive action.
 * Repeat: The amount of times a weapon can fire per turn.
 * Ammunition Load: The amount of ammunition this weapon has when it is fully loaded.
 
-## Building Module _(completion: none)_
+## Building Module `3Mt` _(completion: none)_
 
 The building module defines units that are fixed structures.
 
