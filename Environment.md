@@ -182,12 +182,18 @@ The mobility module gives a unit the capability to move around in the level on i
 * Movement Speed: A factor that determines how far this unit can move per turn.
 * Level Multiplier: Per level type, a multiplier that defines how well it is able to move within a level of that type.
 
-## Constructor Module _(completion: none)_
+## Constructor Module _(completion: done)_
 
 The constructor module gives a unit the capability to construct other units.
 
-* Supported Module: A module that this constructor can build.
-* Build Speed: A factor that determines how fast this constructor can build units.
+* Builds Module: The type of module that this constructor can build.
+* Build Speed: A number that determines how much of a module's work this constructor can complete in a turn.
+* Remaining Speed: A number that indicates how much work this constructor can still complete this turn.
+* Build Target: The object that this module will work on.  Can be either a construction site or another unit that's constructing something.
+
+When a constructor module targets a site, its remaining speed will automatically go to completing work on that site that it supports.  When targeting another unit, this module will effectively assist that other unit in whatever its constructor module targets (the target will effectively become the targeted unit's target).
+
+Work will only happen when the module has a target and that target is adjacent to this module's unit.
 
 ## Container Module _(completion: done)_
 
