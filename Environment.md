@@ -182,7 +182,7 @@ The mobility module gives a unit the capability to move around in the level on i
 * Movement Speed: A factor that determines how far this unit can move per turn.
 * Level Multiplier: Per level type, a multiplier that defines how well it is able to move within a level of that type.
 
-## Constructor Module `2Mt` _(completion: partial)_
+## Constructor Module `2Mt` _(completion: done)_
 
 The constructor module gives a unit the capability to construct other units.
 
