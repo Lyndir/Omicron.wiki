@@ -6,7 +6,7 @@ When you edit a section that has a _completion_ tag, **make sure to update** the
 
 # Game world _(completion: done)_
 
-A single game takes place on one of the moons.  The playable area is defined as "the game world".
+A single game takes place on one of the moons.  The playable area is defined as **"the game world"**.
 
 The game world consists of:
 * a ground level
@@ -23,11 +23,11 @@ The game world's tiles initial content depends on the level.
 
 The tiles are mostly either liquid or solid.  These can be traversed only by units fit for transportation over either or both of these types of terrain.
 
-Debris and vegitation (on certain moons) is distrubted across the game world.
+Debris and vegetation (on certain moons) is distributed across the game world.
 
 Certain tiles provide resources when mined.  See the section on Resources for more.
 
-Randomly, astroids crash into the ground, destroying any non-liquid or solid in a 2 tile radius.  Astroid crashes leave resources in random tiles that were affected by the blast.  These resources can be of any type supported by the space level.
+Randomly, asteroids crash into the ground, destroying any non-liquid or solid in a 2 tile radius.  Asteroid crashes leave resources in random tiles that were affected by the blast.  These resources can be of any type supported by the space level.
 
 Ruins are randomly distributed throughout the world.  They are abandoned buildings that belong to no faction.  Ruined buildings can be reclaimed by repairing them.
 
@@ -39,13 +39,13 @@ The sky tiles are initially all empty.
 
 The space tiles are initially mostly empty except for a few pockets of space debris.
 
-Randomly, new astroids enter the space level as debris.
+Randomly, new asteroids enter the space level as debris.
 
 Space debris can be mined.  See the section on Resources for more.
 
 # Resources _(completion: partial)_
 
-Certain tiles in the game provide the ability to mine resources.  Tiles that provide resources are allocated in the beginning of the game.  Certain events throughout the game can introduce new resources, such as astroids collisions.
+Certain tiles in the game provide the ability to mine resources.  Tiles that provide resources are allocated in the beginning of the game.  Certain events throughout the game can introduce new resources, such as asteroids collisions.
 
 Mining buildings have a reach of three tiles, including their own.  All minable tiles in the building's reach have their available resource counts decreased over time as these resources are extracted and stored in the building.  When the resource count of a tile reaches zero, it can no longer be mined.  Space debris slowly disappears as it is mined until it is completely gone as soon as the resource availability reaches zero.
 
@@ -91,7 +91,7 @@ The rare elements (Re) resource is an abstraction of rare resources that do not 
 
 * Special equipment with extraordinary properties
 
-Re allows a faction to get a unique edge or surprize other factions with a rare display of power.  Re is of special strategic importance, both to control and to prevent others from controlling.
+Re allows a faction to get a unique edge or surprise other factions with a rare display of power.  Re is of special strategic importance, both to control and to prevent others from controlling.
 
 # Victory Conditions _(completion: none)_
 
@@ -111,7 +111,7 @@ The following victory conditions exist, each of which may be individually enable
 
 The planet of Omnicron is distant yet wonderfully rich planet in a neighbouring solar system that can be discovered by space observation.  In comparison to the desolate conditions of the moons and the constant conflict between the factions, Omnicron is a paradise waiting to be colonized.
 
-When the first faction learns about the existance of Omnicron, its location becomes known immediately to all other factions.  This generally triggers a space race or otherwise accelerates the gameplay toward one of the victory conditions.
+When the first faction learns about the existence of Omnicron, its location becomes known immediately to all other factions.  This generally triggers a space race or otherwise accelerates the gameplay toward one of the victory conditions.
 
 To colonize Omnicron and trigger this victory condition, a faction needs to:
 * Build a colonization spacecraft.
@@ -153,7 +153,7 @@ The only way to prevent a faction's victory through insurgency once it has activ
 
 # Units _(completion: partial)_
 
-Game units can be buildings, vehicles or satelites and are defined by a set of modules that implement behavioral traits.  Each module specifies a capabiliy and units implement modules by a unique set of module properties.
+Game units can be buildings, vehicles or satellites and are defined by a set of modules that implement behavioral traits.  Each module specifies a capability and units implement modules by a unique set of module properties.
 
 The game features the following modules:
 * Base: Implemented by all units and defines a set of base properties.
