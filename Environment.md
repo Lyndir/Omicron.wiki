@@ -103,9 +103,11 @@ The following victory conditions exist, each of which may be individually enable
 * Might: A faction has become a super-power by obtaining a score that is 10k greater than that of their second.
 * Capture: 30 turns after a faction has obtained and activated a global insurgency device, it will trigger a revolt with all factions, converting them into the activating faction.
 
-## Supremacy _(completion: none)_
+## Supremacy _(completion: done)_
 
+The most basic victory condition is supremacy.  Supremacy is reached when a faction is the last standing in the game.
 
+To assure victory through supremacy, a faction must destroy all units of the other factions and not be destroyed itself.
 
 ## Migration _(completion: none)_
 
@@ -126,7 +128,7 @@ A faction's attempt at migration can be sabotaged by other factions.  They can:
 
 While ascending, a colonization craft travels from the ground level through the sky level into the space level.  At any of these levels, the craft may be assaulted by rivaling factions in an attempt to sabotage the migrating faction's victory.
 
-## Might _(completion: none)_
+## Might _(completion: done)_
 
 As factions expand, a score metric keeps track of how well they're progressing.  Factions with a larger score are generally farther advanced and more of a danger to factions that lag behind in score.
 
