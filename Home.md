@@ -16,6 +16,10 @@ We are expecting future clients for: web, desktop, iOS, Android.
 
 There is currently one AI in development: [OmicronAI](https://github.com/AODtorusan/OmicronAI). This agent-based hierarchical AI, emulates command structure any (military) organization. More details can be found on the AI project page.
 
-![OmicronAI gui interface screenshot](http://static.angelcorp.be/omicron/OmicronAI.png)
+![OmicronAI v0.1 gui interface screenshot](http://static.angelcorp.be/omicron/OmicronAI.png)
 
 This screenshot shows a status snaphot of the data gathered by the AI. It shows in bright green the location of an engineer (Engineer_1), and its field-of-view (in white). Overlayed is the information of the AI on the presence of fuel (quantity and confidence in the quantity value).
+
+![OmicronAI v0.2 gui interface screenshot](http://stuff.lhunath.com/omicron-ai-0.2.png)
+
+This the current status of the player's GUI.
